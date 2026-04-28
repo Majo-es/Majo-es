@@ -7,7 +7,7 @@
 
 <div align="center">
     <p>
-     <img src= "https://github.com/user-attachments/assets/1931b43d-05cb-4ce2-b318-53eac9a9708f" alt="Word Cloud" width="500" height="500">
+     <img src= "https://github.com/user-attachments/assets/1931b43d-05cb-4ce2-b318-53eac9a9708f" alt="Word Cloud" width="250" height="250">
     </p>
 </div>
 
