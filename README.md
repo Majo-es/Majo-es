@@ -12,11 +12,11 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github.com/Majo-es/Majo-es/blob/c72455e9997e1ad7d1a010c9bca9c9c52cd9a687/header-dark.svg" 
+    srcset="https://github.com/Majo-es/Majo-es/blob/5d9e0d797e14b9c8b1a31e80b6a573ac3e3f5e13/header-dark.svg"
   >
   <img
     alt="Hi, I'm Majo 👋 — STEM x Fashion"
-    src="https://github.com/Majo-es/Majo-es/blob/c72455e9997e1ad7d1a010c9bca9c9c52cd9a687/header-light.svg"
+    src="https://github.com/Majo-es/Majo-es/blob/5d9e0d797e14b9c8b1a31e80b6a573ac3e3f5e13/header-light.svg"
     width="600"
   >
 </picture>
