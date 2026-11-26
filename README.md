@@ -17,11 +17,6 @@
     width="600"
   >
 </picture>
-
-  <p>
-     <img src= "https://github.com/user-attachments/assets/1931b43d-05cb-4ce2-b318-53eac9a9708f" alt="Word Cloud" width="500" height="250">
-    </p>
-
 </div>
 
 
@@ -115,8 +110,10 @@
     <p>
         <img src="https://user-images.githubusercontent.com/43044338/227368857-52958296-7b7b-4c2e-a591-c3a4899cf493.gif " alt="giphy jundog" width="140" height="140"/>
      <img src= "https://github.com/Majo-es/Majo-es/assets/43044338/47a69978-5535-429e-af20-710ef7b84486.png" alt="Image of my Octocat wearing sunglasses, a flower crown, black Converse, and an Aloha shirt" width="100" height="100"> 
+<img src= "https://github.com/user-attachments/assets/1931b43d-05cb-4ce2-b318-53eac9a9708f" alt="Word Cloud" width="500" height="250">
     </p>
 </div>
+
 
 
   
