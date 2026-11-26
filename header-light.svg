@@ -1,0 +1,69 @@
+<svg fill="none" viewBox="0 0 600 300" width="600" height="300" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>
+        @keyframes hi {
+            0% { transform: rotate( 0.0deg) }
+           10% { transform: rotate(14.0deg) }
+           20% { transform: rotate(-8.0deg) }
+           30% { transform: rotate(14.0deg) }
+           40% { transform: rotate(-4.0deg) }
+           50% { transform: rotate(10.0deg) }
+           60% { transform: rotate( 0.0deg) }
+          100% { transform: rotate( 0.0deg) }
+        }
+
+        @keyframes gradient {
+          0%   { background-position: 0% 50%; }
+          50%  { background-position: 100% 50%; }
+          100% { background-position: 0% 50%; }
+        }
+
+        .container {
+          --color-main: #967bb6;
+          --color-primary: #b39ddb;
+          --color-secondary: #d1c4e9;
+          --color-tertiary: #e6e0f0;
+
+          background: linear-gradient(-45deg, var(--color-main), var(--color-primary), var(--color-secondary), var(--color-tertiary));
+          background-size: 400% 400%;
+          animation: gradient 15s ease infinite;
+
+          width: 100%;
+          height: 300px;
+          box-sizing: border-box;
+          padding: 0 28px;
+
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          text-align: center;
+          color: #1f1235;
+
+          font-family: "Space Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+        }
+
+        h1 { margin: 0 0 18px; font-size: 24px; line-height: 1.3; }
+        p  { margin: 0 0 10px; font-size: 14px; line-height: 1.5; }
+
+        .hi {
+          animation: hi 1.5s linear -0.5s infinite;
+          display: inline-block;
+          transform-origin: 70% 70%;
+        }
+
+        @media (prefers-reduced-motion) {
+          .container { animation: none; }
+          .hi { animation: none; }
+        }
+      </style>
+
+      <div class="container">
+        <h1> Hi, I&#8217;m @Majo-es [STEM x Fashion] <span class="hi">👋</span></h1>
+        <p>👩‍💻 UX Designer &amp; Researcher / Data Analyst / Logistics and International Trade Analyst</p>
+        <p>👀 I&#8217;m interested in computer graphics, web design, creative code, and DS.</p>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
