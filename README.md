@@ -9,17 +9,29 @@
     <p>
      <img src= "https://github.com/user-attachments/assets/1931b43d-05cb-4ce2-b318-53eac9a9708f" alt="Word Cloud" width="500" height="250">
     </p>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github.com/Majo-es/Majo-es/blob/c72455e9997e1ad7d1a010c9bca9c9c52cd9a687/header-dark.svg" 
+  >
+  <img
+    alt="Hi, I'm Majo 👋 — STEM x Fashion"
+    src="https://github.com/Majo-es/Majo-es/blob/c72455e9997e1ad7d1a010c9bca9c9c52cd9a687/header-light.svg"
+    width="600"
+  >
+</picture>
+
 </div>
 
 
 
 
-<h2> Hi 👋,  I’m <em> @Majo-es </em> [STEM x Fashion]</h2>
+<!-- <h2> Hi 👋,  I’m <em> @Majo-es </em> [STEM x Fashion]</h2>
 
  👩‍💻 UX Designer & Researcher/ Data Analyst/ Logistics and International Trade Analyst
   
  👀 I’m interested in computer graphics, web design, creative code, and DS. 
-
+--> 
 
 <h6 align="left"> Tech Skills:</h6>
 
