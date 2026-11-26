@@ -6,9 +6,6 @@
 
 
 <div align="center">
-    <p>
-     <img src= "https://github.com/user-attachments/assets/1931b43d-05cb-4ce2-b318-53eac9a9708f" alt="Word Cloud" width="500" height="250">
-    </p>
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
@@ -20,6 +17,10 @@
     width="600"
   >
 </picture>
+
+  <p>
+     <img src= "https://github.com/user-attachments/assets/1931b43d-05cb-4ce2-b318-53eac9a9708f" alt="Word Cloud" width="500" height="250">
+    </p>
 
 </div>
 
